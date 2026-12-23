@@ -1,26 +1,22 @@
-# GenAI LangChain CampusX
+# Generative AI with LangChain — Practice & Projects
 
-A structured learning repository for building generative AI applications with LangChain and Google Generative AI.
+Hands-on implementations, notebooks, and production patterns following the CampusX LangChain curriculum.
 
-## Repository Structure
+## Progress Tracker
 
-```text
-genai-langchain-campusx/
-├── README.md
-├── requirements.txt
-├── 01-models-and-prompts/
-├── 02-structured-outputs-and-parsers/
-├── 03-chains-and-runnables/
-├── 04-rag-pipeline/
-└── 05-tools-and-agents/
-```
-
-## Modules
-
-| Module | Topics |
-|---|---|
-| 01-models-and-prompts | Chat models, embedding models, prompt templates, and history |
-| 02-structured-outputs-and-parsers | Structured output and output parsers |
-| 03-chains-and-runnables | Sequential, parallel, conditional chains, and LCEL |
-| 04-rag-pipeline | Document loaders, splitters, vector stores, retrievers, and RAG projects |
-| 05-tools-and-agents | Custom tools, tool-calling loops, and end-to-end agents |
+| Module | Topic | Notebook / Code | Status |
+| :--- | :--- | :--- | :---: |
+| **01. Foundations** | LangChain Models (LLMs, Chat, Embeddings) | `01-models-and-prompts/` | ⬜ |
+| **01. Foundations** | Prompts & Chat History Management | `01-models-and-prompts/` | ⬜ |
+| **02. Outputs** | Structured Output (Pydantic & TypedDict) | `02-structured-outputs-and-parsers/` | ⬜ |
+| **02. Outputs** | Output Parsers (Str, JSON, Pydantic) | `02-structured-outputs-and-parsers/` | ⬜ |
+| **03. LCEL** | Chains (Sequential, Parallel, Conditional) | `03-chains-and-runnables/` | ⬜ |
+| **03. LCEL** | Runnables & LCEL Primitives | `03-chains-and-runnables/` | ⬜ |
+| **04. RAG** | Document Loaders (PDF, Web, CSV) | `04-rag-pipeline/` | ⬜ |
+| **04. RAG** | Text Splitters & Chunking Strategies | `04-rag-pipeline/` | ⬜ |
+| **04. RAG** | Vector Stores (Chroma & FAISS) | `04-rag-pipeline/` | ⬜ |
+| **04. RAG** | Retrievers (MMR, Multi-Query, Compression) | `04-rag-pipeline/` | ⬜ |
+| **04. RAG** | **Project:** YouTube Transcript RAG Chatbot | `04-rag-pipeline/` | ⬜ |
+| **05. Agents** | Built-in & Custom Tools (`@tool`) | `05-tools-and-agents/` | ⬜ |
+| **05. Agents** | Tool Calling & Execution Loops | `05-tools-and-agents/` | ⬜ |
+| **05. Agents** | **Project:** End-to-End AI Agent | `05-tools-and-agents/` | ⬜ |
